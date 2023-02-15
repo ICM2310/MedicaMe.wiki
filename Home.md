@@ -24,9 +24,8 @@ _MedicaMe_ es una aplicación móvil dedicada a facilitar la compra, recogida y 
 > - Me gustan los libros y las películas de ciencia ficción.
 
 ### Erick Garavito
-> - 
-> - 
-> - 
+> - 5to semestre de Ingeniería de Sistemas.
+> - Me gusta nadar.
 
 ### Camilo Martínez
 > - 20 años, 5° Semestre.
