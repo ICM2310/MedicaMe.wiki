@@ -33,7 +33,7 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 
 # Entrega #2
 ## Diagrama de Clases corregido...
-![Diagrama de Casos de Usos - Medicame](https://user-images.githubusercontent.com/29442839/218916682-fb885304-c9ef-4ace-8059-52217372c6e6.png)
+![Diagrama de Clases corregido](https://user-images.githubusercontent.com/29442839/218918231-6cf8c221-7047-4f38-a42a-a27586ffd327.jpeg)
 
 ## Diagrama de casos de uso...
 ![c77cefcd-450d-4671-b9ce-140f622dfafc](https://user-images.githubusercontent.com/95001823/218899825-450d00b8-37c6-4137-b654-1ad40ceac919.jpg)
