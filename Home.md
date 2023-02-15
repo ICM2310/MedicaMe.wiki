@@ -30,7 +30,7 @@
 
 ### Camilo Martínez
 > - 20 años
-> - Le gusta dibujar
+> - Le gusta dibujar (Artista frustrado)
 > - Experiencia en experiencia de usuario
 
 ### Alberto Vigna
