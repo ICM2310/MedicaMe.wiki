@@ -34,6 +34,6 @@ _MedicaMe_ es una aplicación móvil dedicada a facilitar la compra, recogida y 
 > - Le gusta diseñar los elementos de experiencia de usuario
 
 ### Alberto Vigna
-> - 
-> - 
+> - 20 años.
+> - Me gustan (mucho) los aviones, iba a estudiar aviación pero no me dejaron jajaja
 > - 
