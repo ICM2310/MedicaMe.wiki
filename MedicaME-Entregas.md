@@ -19,3 +19,5 @@ Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.fi
 ![Lean Canva](https://user-images.githubusercontent.com/29442839/218325251-e5a76078-ed9b-4022-afe3-35a6990ac146.png)
 Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https://github.com/ICM2310/MedicaMe/files/10716650/Lean.Canvas.pdf)
 
+## Diagrama de Clases corregido...
+![Diagrama de Casos de Usos - Medicame](https://user-images.githubusercontent.com/29442839/218916682-fb885304-c9ef-4ace-8059-52217372c6e6.png)
