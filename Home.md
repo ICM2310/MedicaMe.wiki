@@ -5,7 +5,7 @@
   <img src="https://user-images.githubusercontent.com/95001823/218896223-6c6f26c5-a961-4a94-a076-76d1a3935b78.png" />
 </p>
 
- # **El equipo**... _Los medicados Javerianos_
+ ## **El equipo**... _Los medicados Javerianos_
 
 <p align="center">
   <img src="https://user-images.githubusercontent.com/95001823/218898882-fd4ba7cf-28e1-40f1-ac77-159f713d7520.png" />
