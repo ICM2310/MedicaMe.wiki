@@ -16,7 +16,7 @@
 ### Luis Bravo
 > - 5to Semestre de Ingeniería de Sistemas
 > - 18 Años (Pero parezco de 13)
-> - Le gustan los videojuegos
+> - Le gustan los videojuegos y tocar guitarra
 
 ### Luisa Parra
 > - 5to semestre de Ingeniería de sistemas
