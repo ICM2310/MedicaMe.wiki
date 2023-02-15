@@ -13,6 +13,7 @@
 
 ## Pantallas principales de la aplicación...
 ![MedicaMe BACKUP (1)](https://user-images.githubusercontent.com/95001823/218899896-1babba82-cd7e-491b-988e-194e776de53f.png)
+Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.figma.com/file/GFdwTtIORyGalwPstaDfqW/MedicaMe-BACKUP_Visualizer?node-id=0%3A1&t=qzZy0fe5cLCzNoNy-1)
 
 ## Lean Canvas...
 ![Lean Canva](https://user-images.githubusercontent.com/29442839/218325251-e5a76078-ed9b-4022-afe3-35a6990ac146.png)
