@@ -3,7 +3,21 @@
 [CompuMovil_MedicaMe.pdf](https://github.com/ICM2310/MedicaMe/files/10716628/CompuMovil_MedicaMe.pdf)
 
 ## Historias de Usuario...
-Puede encontrar las historias de usuario correspondientes al proyecto, en el documento [Historias de Usuario - MedicaMe.docx](https://github.com/ICM2310/MedicaMe/files/10716644/Historias.de.Usuario.-.MedicaMe.docx)
+### Historia #1:
+![Historia de Usuario 1](https://user-images.githubusercontent.com/29442839/218917705-300359b7-8379-468f-971d-ce56a55dcfd3.png)
+### Historia #2:
+![Historia de Usuario 2](https://user-images.githubusercontent.com/29442839/218917714-fbf63685-53b5-4083-b306-62a144fba185.png)
+### Historia #3:
+![Historia de Usuario 3](https://user-images.githubusercontent.com/29442839/218917719-d8879964-913d-4085-ac00-78aa05d4ff2e.png)
+### Historia #4:
+![Historia de Usuario 4](https://user-images.githubusercontent.com/29442839/218917726-6ff0dee9-ed5f-4969-94e7-1b65306f67a1.png)
+### Historia #5:
+![Historia de Usuario 5](https://user-images.githubusercontent.com/29442839/218917729-7caab7db-b5e1-4b78-92a5-3d67106e16a0.png)
+### Historia #6:
+![Historia de Usuario 6](https://user-images.githubusercontent.com/29442839/218917730-ff8e7382-0d80-4778-9a8b-9f86f00fa529.png)
+
+De igual forma, puede encontrar las historias de usuario correspondientes al proyecto, en el documento
+[Historias.de.Usuario.-.MedicaMe.docx](https://github.com/ICM2310/MedicaMe/files/10738945/Historias.de.Usuario.-.MedicaMe.docx)
 
 ## Diagrama de Clases...
 ![Diagrama de Clases Inicial](https://user-images.githubusercontent.com/29442839/218325030-482c47ab-b6e7-4013-a1ba-0e8bda2aa622.png)
