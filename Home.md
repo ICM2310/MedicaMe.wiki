@@ -41,6 +41,4 @@ _MedicaMe_ es una aplicación móvil dedicada a facilitar la compra, recogida y 
 
 
 ## Diagrama de Casos de Usos
-<p align="center">
 ![Diagrama de Casos de Usos - Medicame](https://user-images.githubusercontent.com/29442839/218916164-f4ddecb5-d98f-4ce6-9d83-7265ad1e2b4d.png)
-</p>
