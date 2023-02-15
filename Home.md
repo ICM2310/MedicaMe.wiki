@@ -1,1 +1,41 @@
-Bienvenido a la wiki de MedicaMe!
+# Bienvenido a la wiki de MedicaMe!
+
+ # **MedicaMe**
+## MedicaMe , es una aplicación móvil dedicada a facilitar la compra, recogida y envío de medicamentos mediante eps, medicina prepagada y particular.
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/95001823/218896223-6c6f26c5-a961-4a94-a076-76d1a3935b78.png" />
+</p>
+
+ # **El equipo**
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/95001823/218898882-fd4ba7cf-28e1-40f1-ac77-159f713d7520.png" />
+</p>
+
+## _Sobre los integrantes..._
+
+### Luis Bravo
+> - 5to Semestre de Ingeniería de Sistemas
+> - 18 Años
+> - Le gustan los videojuegos
+
+### Luisa Parra
+> - 
+> - 
+> - 
+
+### Erick Garavito
+> - 
+> - 
+> - 
+
+### Camilo Martínez
+> - 
+> - 
+> - 
+
+### Alberto Vigna
+> - 
+> - 
+> - 
