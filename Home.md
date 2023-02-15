@@ -29,9 +29,9 @@ _MedicaMe_ es una aplicación móvil dedicada a facilitar la compra, recogida y 
 > - 
 
 ### Camilo Martínez
-> - 20 años
+> - 20 años, 5° Semestre
 > - Le gusta dibujar (Artista frustrado)
-> - Experiencia en experiencia de usuario
+> - Le gusta diseñar los elementos de experiencia de usuario
 
 ### Alberto Vigna
 > - 
