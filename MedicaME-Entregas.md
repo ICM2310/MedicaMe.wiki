@@ -28,6 +28,9 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 
 
 # Entrega #2
+## Presentación:
+[CompuMovil_MedicaMe.pdf](https://github.com/ICM2310/MedicaMe/files/10739126/CompuMovil_MedicaMe.pdf)
+
 ## Diagrama de Clases corregido...
 ![Diagrama de Clases corregido](https://user-images.githubusercontent.com/29442839/218918231-6cf8c221-7047-4f38-a42a-a27586ffd327.jpeg)
 
