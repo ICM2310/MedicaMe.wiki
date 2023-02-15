@@ -19,9 +19,9 @@
 > - Le gustan los videojuegos
 
 ### Luisa Parra
-> - 
-> - 
-> - 
+> - 5to semestre de Ingeniería de sistemas
+> - Solo me gustan las bases de datos relacionales (traumas con Mongodb)
+> - Me gustan los libros y las películas de ciencia ficción
 
 ### Erick Garavito
 > - 
