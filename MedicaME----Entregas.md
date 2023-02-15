@@ -6,7 +6,7 @@
 ![c77cefcd-450d-4671-b9ce-140f622dfafc](https://user-images.githubusercontent.com/95001823/218899825-450d00b8-37c6-4137-b654-1ad40ceac919.jpg)
 
 ## Historias de Usuario...
-[Historias de Usuario - MedicaMe.docx](https://github.com/ICM2310/MedicaMe/files/10716644/Historias.de.Usuario.-.MedicaMe.docx)
+Puede encontrar las historias de usuario correspondientes al proyecto, en el documento [Historias de Usuario - MedicaMe.docx](https://github.com/ICM2310/MedicaMe/files/10716644/Historias.de.Usuario.-.MedicaMe.docx)
 
 ## Diagrama de Clases...
 ![Diagrama de Clases Inicial](https://user-images.githubusercontent.com/29442839/218325030-482c47ab-b6e7-4013-a1ba-0e8bda2aa622.png)
@@ -17,5 +17,5 @@ Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.fi
 
 ## Lean Canvas...
 ![Lean Canva](https://user-images.githubusercontent.com/29442839/218325251-e5a76078-ed9b-4022-afe3-35a6990ac146.png)
-[Lean Canvas.pdf](https://github.com/ICM2310/MedicaMe/files/10716650/Lean.Canvas.pdf)
+Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https://github.com/ICM2310/MedicaMe/files/10716650/Lean.Canvas.pdf)
 
