@@ -20,7 +20,7 @@ _MedicaMe_ es una aplicación móvil dedicada a facilitar la compra, recogida y 
 
 ### Luisa Parra
 > - 5to semestre de Ingeniería de sistemas
-> - Solo me gustan las bases de datos relacionales (traumas con Mongodb)
+> - Solo me gustan las bases de datos relacionales (traumas con MongoDB)
 > - Me gustan los libros y las películas de ciencia ficción
 
 ### Erick Garavito
