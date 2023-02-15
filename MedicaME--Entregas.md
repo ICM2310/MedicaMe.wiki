@@ -1,5 +1,5 @@
 # Entrega #1
-## Presentación:
+## Presentación inicial del proyecto:
 [CompuMovil_MedicaMe.pdf](https://github.com/ICM2310/MedicaMe/files/10716628/CompuMovil_MedicaMe.pdf)
 
 ## Diagrama de casos de uso...
