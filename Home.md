@@ -1,1 +1,1 @@
-Welcome to the MedicaMe wiki!
+Bienvenido a la wiki de MedicaMe!
