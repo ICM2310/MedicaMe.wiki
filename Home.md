@@ -1,6 +1,4 @@
-# Bienvenido a la wiki de MedicaMe!
-
- # **MedicaMe**
+# Bienvenido a la wiki de **MedicaMe**!
 ## MedicaMe , es una aplicación móvil dedicada a facilitar la compra, recogida y envío de medicamentos mediante eps, medicina prepagada y particular.
 
 <p align="center">
