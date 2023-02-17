@@ -3,6 +3,7 @@
 [CompuMovil_MedicaMe.pdf](https://github.com/ICM2310/MedicaMe/files/10716628/CompuMovil_MedicaMe.pdf)
 
 ## Historias de Usuario...
+A continuación se presentan las historias de usuario correspondientes al proyecto...
 ### Historia #1:
 ![Historia de Usuario 1](https://user-images.githubusercontent.com/29442839/218917705-300359b7-8379-468f-971d-ce56a55dcfd3.png)
 ### Historia #2:
@@ -38,5 +39,5 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 ![c77cefcd-450d-4671-b9ce-140f622dfafc](https://user-images.githubusercontent.com/95001823/218899825-450d00b8-37c6-4137-b654-1ad40ceac919.jpg)
 
 ## Pantallas principales de la aplicación...
-![MedicaMe BACKUP (1)](https://user-images.githubusercontent.com/95001823/218899896-1babba82-cd7e-491b-988e-194e776de53f.png)
+![MedicaMe BACKUP (1)](https://user-images.githubusercontent.com/95001823/219515387-738e712d-db13-458e-a102-42c6bb584300.png)
 Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.figma.com/file/GFdwTtIORyGalwPstaDfqW/MedicaMe-BACKUP_Visualizer?node-id=0%3A1&t=qzZy0fe5cLCzNoNy-1)
