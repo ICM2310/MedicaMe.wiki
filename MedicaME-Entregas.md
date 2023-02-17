@@ -39,5 +39,5 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 ![c77cefcd-450d-4671-b9ce-140f622dfafc](https://user-images.githubusercontent.com/95001823/218899825-450d00b8-37c6-4137-b654-1ad40ceac919.jpg)
 
 ## Pantallas principales de la aplicación...
-![MedicaMe BACKUP (1)](https://user-images.githubusercontent.com/95001823/219515387-738e712d-db13-458e-a102-42c6bb584300.png)
+![MedicaMe BACKUP (1)](https://user-images.githubusercontent.com/95001823/219518004-2e9b6dca-0afe-486c-89a1-f273c7e9b9e5.png)
 Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.figma.com/file/GFdwTtIORyGalwPstaDfqW/MedicaMe-BACKUP_Visualizer?node-id=0%3A1&t=qzZy0fe5cLCzNoNy-1)
