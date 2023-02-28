@@ -37,7 +37,7 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 # Entrega #1.2
 La siguiente entrega del proyecto contiene los mockups de las interfaces realizadas, la corrección del diagrama de clases y la adición del diagrama de casos de uso, que toma en cuenta las historias de usuario descritas en la entrega anterior.
 ## Presentación del proyecto (Entregada el 1 Marzo de 2023):
-[CompuMovil_MedicaMe - Entrega 2.pdf](https://github.com/ICM2310/MedicaMe/files/10739129/CompuMovil_MedicaMe.-.Entrega.2.pdf)
+[CompuMovil_MedicaMe - Entrega 2.pdf](https://github.com/ICM2310/MedicaMe/files/10852007/CompuMovil_MedicaMe.-.Entrega.2.pdf)
 
 ## Diagrama de Clases corregido...
 ![Diagrama de Clases corregido](https://user-images.githubusercontent.com/29442839/218918231-6cf8c221-7047-4f38-a42a-a27586ffd327.jpeg)
@@ -48,3 +48,4 @@ La siguiente entrega del proyecto contiene los mockups de las interfaces realiza
 ## Pantallas principales de la aplicación...
 ![MedicaMe_Interfaces](https://user-images.githubusercontent.com/95001823/221885831-127edd5a-10e0-49e7-84ee-ed49cd5063b2.png)
 Para visualizar de manera detallada acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
+
