@@ -1,4 +1,4 @@
-# Entrega #1
+# Entrega #1.1
 La siguiente entrega del proyecto contiene el planteamiento inicial de la idea del mismo, junto con las historias de usuario, el diagrama de clases inicial, y el modelo lean canvas aplicado al proyecto.
 ## Presentación inicial del proyecto (Entregada el 15 de Febrero de 2023):
 [CompuMovil_MedicaMe.pdf](https://github.com/ICM2310/MedicaMe/files/10716628/CompuMovil_MedicaMe.pdf)
@@ -34,7 +34,7 @@ Para visualizar de manera detallada acceda al documento [Lean Canvas.pdf](https:
 
 
 
-# Entrega #2
+# Entrega #1.2
 La siguiente entrega del proyecto contiene los mockups de las interfaces realizadas, la corrección del diagrama de clases y la adición del diagrama de casos de uso, que toma en cuenta las historias de usuario descritas en la entrega anterior.
 ## Presentación del proyecto (Entregada el 1 Marzo de 2023):
 [CompuMovil_MedicaMe - Entrega 2.pdf](https://github.com/ICM2310/MedicaMe/files/10739129/CompuMovil_MedicaMe.-.Entrega.2.pdf)
