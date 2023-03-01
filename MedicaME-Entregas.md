@@ -60,5 +60,5 @@ da acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7
 
 # Entrega #1.3
 La siguiente entrega del proyecto contiene las correciones realizadas en la entrega 1.2, más las interfaces implementadas en Android Studio.
-## Presentación del proyecto (Entregada el 1 Marzo de 2023):
+## Presentación del proyecto con las interfaces implementadas (Entregada el 1 Marzo de 2023):
 [CompuMovil_MedicaMe - Entrega 1.3.pdf](https://github.com/ICM2310/MedicaMe/files/10855937/CompuMovil_MedicaMe.-.Entrega.1.3.pdf)
