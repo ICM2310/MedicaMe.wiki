@@ -77,7 +77,7 @@ Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al c�
 ![diagramaCasosDeUso](https://user-images.githubusercontent.com/103967100/232993679-bffb21d5-8289-47f9-a3c8-0f5d8713ce3c.png)
 
 ## Evolución en el diseño (Diagrama de clases)
-![Diagrama de clases medicaMe drawio](https://user-images.githubusercontent.com/95001823/233092037-bb380e58-e1ff-4c4b-8b5e-fcd9dd751d11.png)
+![Diagrama de clases medicaMe drawio](https://user-images.githubusercontent.com/95001823/233094458-93dafb18-5c99-4c33-aff9-7072447e44c0.png)
 
 ## Pantallas principales de la aplicación (Actualizadas para incorporar el cargue de imagenes)...
 ![MedicaMe Visualizer](https://user-images.githubusercontent.com/95001823/232970893-9a83a84c-a104-4c8a-83e6-e2b707d734ac.png)
