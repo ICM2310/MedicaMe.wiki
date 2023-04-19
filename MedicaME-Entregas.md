@@ -48,9 +48,8 @@ La siguiente entrega del proyecto contiene los mockups de las interfaces realiza
 
 ## Pantallas principales de la aplicación...
 ![MedicaMe_Interfaces](https://user-images.githubusercontent.com/95001823/221885831-127edd5a-10e0-49e7-84ee-ed49cd5063b2.png)
-Para visualizar de manera detalla
 [CompuMovil_MedicaMe - Entrega 1.2.pdf](https://github.com/ICM2310/MedicaMe/files/10855941/CompuMovil_MedicaMe.-.Entrega.1.2.pdf)
-da acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
+Para visualizar de manera detallada... acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
 
 
 
@@ -62,3 +61,20 @@ da acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7
 La siguiente entrega del proyecto contiene las correciones realizadas en la entrega 1.2, más las interfaces implementadas en Android Studio.
 ## Presentación del proyecto con las interfaces implementadas (Entregada el 1 Marzo de 2023):
 [CompuMovil_MedicaMe - Entrega 1.3.pdf](https://github.com/ICM2310/MedicaMe/files/10861980/CompuMovil_MedicaMe.-.Entrega.1.3.pdf)
+
+
+
+***
+
+
+
+
+# Entrega #2
+Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al código, como autenticación, mapas, rutas, entre otros.
+## Presentación del proyecto con las interfaces implementadas (Entregada el 1 Marzo de 2023):
+
+
+## Pantallas principales de la aplicación (Actualizadas para incorporar el cargue de imagenes)...
+![MedicaMe Visualizer](https://user-images.githubusercontent.com/95001823/232970893-9a83a84c-a104-4c8a-83e6-e2b707d734ac.png)
+[CompuMovil_MedicaMe - Entrega 1.3.pdf](https://github.com/ICM2310/MedicaMe/files/10855941/CompuMovil_MedicaMe.-.Entrega.1.2.pdf)
+Para visualizar de manera detallada... acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
