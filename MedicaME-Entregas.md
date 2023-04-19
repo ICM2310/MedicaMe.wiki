@@ -76,5 +76,4 @@ Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al c√
 
 ## Pantallas principales de la aplicaci√≥n (Actualizadas para incorporar el cargue de imagenes)...
 ![MedicaMe Visualizer](https://user-images.githubusercontent.com/95001823/232970893-9a83a84c-a104-4c8a-83e6-e2b707d734ac.png)
-[CompuMovil_MedicaMe - Entrega 1.3.pdf](https://github.com/ICM2310/MedicaMe/files/10855941/CompuMovil_MedicaMe.-.Entrega.1.2.pdf)
 Para visualizar de manera detallada... acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
