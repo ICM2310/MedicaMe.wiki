@@ -71,7 +71,9 @@ La siguiente entrega del proyecto contiene las correciones realizadas en la entr
 
 # Entrega #2
 Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al código, como autenticación, mapas, rutas, entre otros.
-## Presentación del proyecto con las interfaces implementadas (Entregada el 1 Marzo de 2023):
+## Presentación del proyecto con las interfaces implementadas y cambios realizados (Entregada el 1 Marzo de 2023):
+[CompuMovil_MedicaMe - Entrega2.pdf](https://github.com/ICM2310/MedicaMe/files/11273762/CompuMovil_MedicaMe.-.Entrega2.pdf)
+
 
 ## Evolución en el diseño (Diagrama de casos de uso)
 ![diagramaCasosDeUso](https://user-images.githubusercontent.com/103967100/232993679-bffb21d5-8289-47f9-a3c8-0f5d8713ce3c.png)
