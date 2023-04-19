@@ -73,8 +73,11 @@ La siguiente entrega del proyecto contiene las correciones realizadas en la entr
 Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al código, como autenticación, mapas, rutas, entre otros.
 ## Presentación del proyecto con las interfaces implementadas (Entregada el 1 Marzo de 2023):
 
-## Evolución en el diseño (diagrama de casos de uso y clases)
+## Evolución en el diseño (Diagrama de casos de uso)
 ![diagramaCasosDeUso](https://user-images.githubusercontent.com/103967100/232993679-bffb21d5-8289-47f9-a3c8-0f5d8713ce3c.png)
+
+## Evolución en el diseño (Diagrama de clases)
+![Diagrama de clases medicaMe drawio](https://user-images.githubusercontent.com/95001823/233092037-bb380e58-e1ff-4c4b-8b5e-fcd9dd751d11.png)
 
 ## Pantallas principales de la aplicación (Actualizadas para incorporar el cargue de imagenes)...
 ![MedicaMe Visualizer](https://user-images.githubusercontent.com/95001823/232970893-9a83a84c-a104-4c8a-83e6-e2b707d734ac.png)
