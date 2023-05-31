@@ -86,7 +86,7 @@ Se presenta la entrega 2. Principalmente, la misma agrega implementaciones al c√
 Para visualizar de manera detallada... acceda al [Proyecto en Figma](https://www.figma.com/file/78jJ5e2D2FpDkWp4p7R7Gq/MedicaMe-Visualizer?t=R4NOmV0DOZqioxX7-1)
 
 # Entrega #3 - Final
-Se presenta la entrega 3.
+Se presenta la entrega 3, en el PDF adjunto.
 ## Presentacion final
 [CompuMovil_MedicaMe - Entrega3.pdf](https://github.com/ICM2310/MedicaMe/files/11609431/CompuMovil_MedicaMe.-.Entrega3.pdf)
 
