@@ -88,7 +88,6 @@ Para visualizar de manera detallada... acceda al [Proyecto en Figma](https://www
 # Entrega #3 - Final
 Se presenta la entrega 3, en el PDF adjunto.
 ## Presentacion final
-[CompuMovil_MedicaMe - Entrega3.pdf](https://github.com/ICM2310/MedicaMe/files/11609431/CompuMovil_MedicaMe.-.Entrega3.pdf)
 
-
+[CompuMovil_MedicaMe - Entrega3.pdf](https://github.com/ICM2310/MedicaMe/files/11614892/CompuMovil_MedicaMe.-.Entrega3.pdf)
 
